@@ -1,0 +1,3 @@
+- scripts/ipsae.py: DunbrackLab ipsae (https://github.com/DunbrackLab/IPSAE), used for ipSAE calculation; see file header for license/usage.
+- scripts/scoring.py: deterministic scoring utilities written for Science-Agent-Lab lesson 02/04 (MIT).
+- scripts/recheck_top.py: original code for the lesson-04 advanced challenge "高分候选复核" (MIT).

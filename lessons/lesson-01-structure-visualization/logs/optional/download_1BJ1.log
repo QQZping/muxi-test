@@ -1,0 +1,16 @@
+{
+  "pdb_id": "1BJ1",
+  "header_id": "1BJ1",
+  "title": "VASCULAR ENDOTHELIAL GROWTH FACTOR IN COMPLEX WITH A NEUTRALIZING ANTIBODY",
+  "atom_hetatm_records": 8694,
+  "chains": {
+    "H": 1858,
+    "J": 1703,
+    "K": 1735,
+    "L": 1811,
+    "V": 792,
+    "W": 795
+  },
+  "output": "/workspace/AI4S-Practice/lesson-01/outputs/1BJ1.pdb",
+  "bytes": 765369
+}

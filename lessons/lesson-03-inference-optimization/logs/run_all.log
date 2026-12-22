@@ -1,0 +1,94 @@
+=== [1/4] environment check (before) 2026-12-22T00:38:54+08:00 ===
+Boltz-2 Version: 2.2.0
+Torch Version: 2.8.0+metax3.9.0.8
+Triton Version: 3.0.0
+GPU Ready: True
+=== [2/4] baseline: python boltz_e2e.py --no-cueq --profile 2026-12-22T00:39:12+08:00 ===
+Initializing full Boltz-2, cuEquivariance=False, device=cuda, dtype=bf16
+Features ready: tokens=512, MSA rows=16, atoms=2560/2560; output=/data/AI4S-Practice/lesson-03/outputs/full-torch-20261221T163921380093Z
+Warmup 1: 17317.424 ms
+Warmup 2: 16566.058 ms
+Warmup 3: 16576.445 ms
+Warmup 4: 16550.822 ms
+Warmup 5: 16550.553 ms
+Warmup 6: 16553.753 ms
+Warmup stable: median drift=0.15%, recent spread=0.02%
+Run 1/10: 16553.535 ms; coordinates and confidence finite
+Run 2/10: 16561.392 ms; coordinates and confidence finite
+Run 3/10: 16550.916 ms; coordinates and confidence finite
+Run 4/10: 16560.744 ms; coordinates and confidence finite
+Run 5/10: 16552.654 ms; coordinates and confidence finite
+Run 6/10: 16556.919 ms; coordinates and confidence finite
+Run 7/10: 16551.274 ms; coordinates and confidence finite
+Run 8/10: 16559.946 ms; coordinates and confidence finite
+Run 9/10: 16557.848 ms; coordinates and confidence finite
+Run 10/10: 16564.603 ms; coordinates and confidence finite
+Profiling model E2E 1/1 (separate from timings)
+Saved profiler table: /data/AI4S-Practice/lesson-03/outputs/full-torch-20261221T163921380093Z/profile-01.txt; trace: /data/AI4S-Practice/lesson-03/outputs/full-torch-20261221T163921380093Z/trace-01.json.gz
+Mean model E2E: 16556.983 ms; median: 16557.384 ms
+Peak allocated: 3.875 GiB; reserved: 4.385 GiB
+Saved results: /data/AI4S-Practice/lesson-03/outputs/full-torch-20261221T163921380093Z
+=== [3/4] install mcequivariance_lite wheel + env check (after) 2026-12-22T00:49:05+08:00 ===
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple/, https://mirrors.aliyun.com/pypi/simple/
+Processing ./mcequivariance_lite-0.1.0-py3-none-any.whl
+Requirement already satisfied: torch>=2.4 in /opt/conda/lib/python3.12/site-packages (from mcequivariance-lite==0.1.0) (2.8.0+metax3.9.0.8)
+Requirement already satisfied: triton>=3.0 in /opt/conda/lib/python3.12/site-packages (from mcequivariance-lite==0.1.0) (3.0.0+metax3.9.0.8)
+Collecting cuequivariance-torch<0.14,>=0.13 (from mcequivariance-lite==0.1.0)
+  Downloading cuequivariance_torch-0.13.0-py3-none-any.whl (184 kB)
+Requirement already satisfied: cuequivariance in /opt/conda/lib/python3.12/site-packages (from cuequivariance-torch<0.14,>=0.13->mcequivariance-lite==0.1.0) (0.11.1)
+Requirement already satisfied: filelock in /opt/conda/lib/python3.12/site-packages (from torch>=2.4->mcequivariance-lite==0.1.0) (3.32.7)
+Requirement already satisfied: typing-extensions>=4.10.0 in /opt/conda/lib/python3.12/site-packages (from torch>=2.4->mcequivariance-lite==0.1.0) (4.16.0)
+Requirement already satisfied: sympy>=1.13.3 in /opt/conda/lib/python3.12/site-packages (from torch>=2.4->mcequivariance-lite==0.1.0) (1.14.0)
+Requirement already satisfied: networkx in /opt/conda/lib/python3.12/site-packages (from torch>=2.4->mcequivariance-lite==0.1.0) (3.6.1)
+Requirement already satisfied: jinja2 in /opt/conda/lib/python3.12/site-packages (from torch>=2.4->mcequivariance-lite==0.1.0) (3.1.6)
+Requirement already satisfied: fsspec in /opt/conda/lib/python3.12/site-packages (from torch>=2.4->mcequivariance-lite==0.1.0) (2026.6.0)
+Requirement already satisfied: setuptools in /opt/conda/lib/python3.12/site-packages (from torch>=2.4->mcequivariance-lite==0.1.0) (69.5.1)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /opt/conda/lib/python3.12/site-packages (from sympy>=1.13.3->torch>=2.4->mcequivariance-lite==0.1.0) (1.3.0)
+Requirement already satisfied: numpy in /opt/conda/lib/python3.12/site-packages (from cuequivariance->cuequivariance-torch<0.14,>=0.13->mcequivariance-lite==0.1.0) (2.1.3)
+Requirement already satisfied: opt-einsum in /opt/conda/lib/python3.12/site-packages (from cuequivariance->cuequivariance-torch<0.14,>=0.13->mcequivariance-lite==0.1.0) (3.4.0)
+Requirement already satisfied: scipy in /opt/conda/lib/python3.12/site-packages (from cuequivariance->cuequivariance-torch<0.14,>=0.13->mcequivariance-lite==0.1.0) (1.13.1)
+Requirement already satisfied: MarkupSafe>=2.0 in /opt/conda/lib/python3.12/site-packages (from jinja2->torch>=2.4->mcequivariance-lite==0.1.0) (3.0.3)
+Installing collected packages: cuequivariance-torch, mcequivariance-lite
+  Attempting uninstall: cuequivariance-torch
+    Found existing installation: cuequivariance-torch 0.11.1
+    Uninstalling cuequivariance-torch-0.11.1:
+      Successfully uninstalled cuequivariance-torch-0.11.1
+
+Successfully installed cuequivariance-torch-0.13.0 mcequivariance-lite-0.1.0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Boltz-2 Version: 2.2.0
+Torch Version: 2.8.0+metax3.9.0.8
+Triton Version: 3.0.0
+GPU Ready: True
+=== [4/4] optimized: python boltz_e2e.py --cueq --profile 2026-12-22T00:49:26+08:00 ===
+cuEquivariance ops: /opt/conda/lib/python3.12/site-packages/cuequivariance_ops_torch/__init__.py (mcEquivariance, Triton only)
+Initializing full Boltz-2, cuEquivariance=True, device=cuda, dtype=bf16
+Features ready: tokens=512, MSA rows=16, atoms=2560/2560; output=/data/AI4S-Practice/lesson-03/outputs/full-cueq-20261221T164935071624Z
+Warmup 1: 38443.467 ms
+Warmup 2: 7500.472 ms
+Warmup 3: 7500.941 ms
+Warmup 4: 7521.611 ms
+Warmup 5: 7545.524 ms
+Warmup 6: 7545.457 ms
+Warmup stable: median drift=0.59%, recent spread=0.32%
+Run 1/10: 7543.832 ms; coordinates and confidence finite
+Run 2/10: 7544.450 ms; coordinates and confidence finite
+Run 3/10: 7544.323 ms; coordinates and confidence finite
+Run 4/10: 7548.399 ms; coordinates and confidence finite
+Run 5/10: 7545.761 ms; coordinates and confidence finite
+Run 6/10: 7548.737 ms; coordinates and confidence finite
+Run 7/10: 7547.446 ms; coordinates and confidence finite
+Run 8/10: 7550.895 ms; coordinates and confidence finite
+Run 9/10: 7555.045 ms; coordinates and confidence finite
+Run 10/10: 7551.133 ms; coordinates and confidence finite
+Profiling model E2E 1/1 (separate from timings)
+Saved profiler table: /data/AI4S-Practice/lesson-03/outputs/full-cueq-20261221T164935071624Z/profile-01.txt; trace: /data/AI4S-Practice/lesson-03/outputs/full-cueq-20261221T164935071624Z/trace-01.json.gz
+Mean model E2E: 7548.002 ms; median: 7547.923 ms
+Peak allocated: 3.875 GiB; reserved: 4.625 GiB
+Saved results: /data/AI4S-Practice/lesson-03/outputs/full-cueq-20261221T164935071624Z
+=== outputs ===
+outputs/full-cueq-20261221T164935071624Z/profile-01.txt
+outputs/full-cueq-20261221T164935071624Z/trace-01.json.gz
+outputs/full-torch-20261221T163921380093Z/profile-01.txt
+outputs/full-torch-20261221T163921380093Z/trace-01.json.gz
+ALL_DONE 2026-12-22T00:56:27+08:00

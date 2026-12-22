@@ -1,0 +1,37 @@
+{
+  "name": "lesson-06-PDL1-5O45-50x4-strict-openscience",
+  "target_pdb": "/workspace/AI4S-Practice/lesson-06/inputs/5O45_A_clean.pdb",
+  "run_dir": "/workspace/AI4S-Practice/lesson-06/run",
+  "contigs": "A17-145/0 60-90",
+  "hotspot_res": [
+    "A56",
+    "A58",
+    "A123",
+    "A115",
+    "A122",
+    "A66"
+  ],
+  "diffusion_steps": 50,
+  "seed_base": 20261230,
+  "n_backbones": 50,
+  "seqs_per_backbone": 4,
+  "sampling_temp": [
+    0.1
+  ],
+  "rfd_workers": 4,
+  "mpnn_workers": 4,
+  "boltz_workers": 4,
+  "boltz": {
+    "recycling_steps": 3,
+    "sampling_steps": 200,
+    "diffusion_samples": 1,
+    "step_scale": 1.5
+  },
+  "dirs": {
+    "backbones": "backbones",
+    "sequences": "mpnn",
+    "complexes": "complexes",
+    "fasta": "designed_sequences.fasta"
+  },
+  "scores_csv": "scores.csv"
+}

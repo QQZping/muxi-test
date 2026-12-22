@@ -1,0 +1,2 @@
+/opt/maca/mxgpu_llvm/bin/mxcc -O3 -std=c++14 -Icommon -Iv1_vanilla -Iv2_neighbor_list -Iv3_tile -I/opt/maca/tools/cu-bridge/include -L/opt/maca/tools/cu-bridge/lib -L/opt/maca/lib -Wl,-rpath,/opt/maca/tools/cu-bridge/lib -Wl,-rpath,/opt/maca/lib -lcuda -lruntime_cu -o nb_lab main.cu v1_vanilla/nb_v1.cu v2_neighbor_list/nb_v2.cu v3_tile/nb_v3.cu
+-rwxr-xr-x 1 root root 205632 Dec 22 01:06 nb_lab

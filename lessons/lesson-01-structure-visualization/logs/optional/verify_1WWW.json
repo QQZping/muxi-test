@@ -1,0 +1,20 @@
+{
+  "title": "NGF IN COMPLEX WITH DOMAIN 5 OF THE TRKA RECEPTOR",
+  "badge": "1WWW",
+  "stat": "蛋白质原子 3283 · 杂原子 262",
+  "chains": "链 V\n108 aa\n链 W\n109 aa\n链 X\n101 aa\n链 Y\n101 aa",
+  "canvas": 1,
+  "png_bytes": 204660,
+  "rotate_changed": true,
+  "chain_button_count": 4,
+  "chain_toggle_changed": true,
+  "chain_class_before_after": [
+    "chain-btn active",
+    "chain-btn active off"
+  ],
+  "rep_switch": true,
+  "external_requests": [],
+  "page_errors": [],
+  "console_errors": [],
+  "id_match": true
+}

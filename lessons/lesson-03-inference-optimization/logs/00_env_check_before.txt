@@ -1,0 +1,4 @@
+Boltz-2 Version: 2.2.0
+Torch Version: 2.8.0+metax3.9.0.8
+Triton Version: 3.0.0
+GPU Ready: True

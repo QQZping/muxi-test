@@ -1,0 +1,6 @@
+Skill code (download_pdb.py, build_viewer.py, viewer.html.template, SKILL.md) was written for this assignment (2026-12-21), MIT-style use permitted for coursework.
+
+Bundled third-party library:
+- 3Dmol.js v2.4.0 (assets/3dmol.min.js), MIT License, https://github.com/3dmol/3Dmol.js
+  Source fetched from https://unpkg.com/3dmol@2.4.0/build/3Dmol-min.js
+  The library is embedded into generated HTML to make the viewer work offline.

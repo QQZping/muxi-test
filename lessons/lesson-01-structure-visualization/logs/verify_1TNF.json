@@ -1,0 +1,20 @@
+{
+  "title": "THE STRUCTURE OF TUMOR NECROSIS FACTOR-ALPHA AT 2.6 ANGSTROMS RESOLUTION. IMPLICATIONS FOR RECEPTOR BINDING",
+  "badge": "1TNF",
+  "stat": "蛋白质原子 3552",
+  "chains": "链 A\n152 aa\n链 B\n152 aa\n链 C\n152 aa",
+  "canvas": 1,
+  "png_bytes": 295091,
+  "rotate_changed": true,
+  "chain_button_count": 3,
+  "chain_toggle_changed": true,
+  "chain_class_before_after": [
+    "chain-btn active",
+    "chain-btn active off"
+  ],
+  "rep_switch": true,
+  "external_requests": [],
+  "page_errors": [],
+  "console_errors": [],
+  "id_match": true
+}

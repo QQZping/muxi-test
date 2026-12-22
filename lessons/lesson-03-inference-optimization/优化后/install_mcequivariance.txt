@@ -1,0 +1,27 @@
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple/, https://mirrors.aliyun.com/pypi/simple/
+Processing ./mcequivariance_lite-0.1.0-py3-none-any.whl
+Requirement already satisfied: torch>=2.4 in /opt/conda/lib/python3.12/site-packages (from mcequivariance-lite==0.1.0) (2.8.0+metax3.9.0.8)
+Requirement already satisfied: triton>=3.0 in /opt/conda/lib/python3.12/site-packages (from mcequivariance-lite==0.1.0) (3.0.0+metax3.9.0.8)
+Collecting cuequivariance-torch<0.14,>=0.13 (from mcequivariance-lite==0.1.0)
+  Downloading cuequivariance_torch-0.13.0-py3-none-any.whl (184 kB)
+Requirement already satisfied: cuequivariance in /opt/conda/lib/python3.12/site-packages (from cuequivariance-torch<0.14,>=0.13->mcequivariance-lite==0.1.0) (0.11.1)
+Requirement already satisfied: filelock in /opt/conda/lib/python3.12/site-packages (from torch>=2.4->mcequivariance-lite==0.1.0) (3.32.7)
+Requirement already satisfied: typing-extensions>=4.10.0 in /opt/conda/lib/python3.12/site-packages (from torch>=2.4->mcequivariance-lite==0.1.0) (4.16.0)
+Requirement already satisfied: sympy>=1.13.3 in /opt/conda/lib/python3.12/site-packages (from torch>=2.4->mcequivariance-lite==0.1.0) (1.14.0)
+Requirement already satisfied: networkx in /opt/conda/lib/python3.12/site-packages (from torch>=2.4->mcequivariance-lite==0.1.0) (3.6.1)
+Requirement already satisfied: jinja2 in /opt/conda/lib/python3.12/site-packages (from torch>=2.4->mcequivariance-lite==0.1.0) (3.1.6)
+Requirement already satisfied: fsspec in /opt/conda/lib/python3.12/site-packages (from torch>=2.4->mcequivariance-lite==0.1.0) (2026.6.0)
+Requirement already satisfied: setuptools in /opt/conda/lib/python3.12/site-packages (from torch>=2.4->mcequivariance-lite==0.1.0) (69.5.1)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /opt/conda/lib/python3.12/site-packages (from sympy>=1.13.3->torch>=2.4->mcequivariance-lite==0.1.0) (1.3.0)
+Requirement already satisfied: numpy in /opt/conda/lib/python3.12/site-packages (from cuequivariance->cuequivariance-torch<0.14,>=0.13->mcequivariance-lite==0.1.0) (2.1.3)
+Requirement already satisfied: opt-einsum in /opt/conda/lib/python3.12/site-packages (from cuequivariance->cuequivariance-torch<0.14,>=0.13->mcequivariance-lite==0.1.0) (3.4.0)
+Requirement already satisfied: scipy in /opt/conda/lib/python3.12/site-packages (from cuequivariance->cuequivariance-torch<0.14,>=0.13->mcequivariance-lite==0.1.0) (1.13.1)
+Requirement already satisfied: MarkupSafe>=2.0 in /opt/conda/lib/python3.12/site-packages (from jinja2->torch>=2.4->mcequivariance-lite==0.1.0) (3.0.3)
+Installing collected packages: cuequivariance-torch, mcequivariance-lite
+  Attempting uninstall: cuequivariance-torch
+    Found existing installation: cuequivariance-torch 0.11.1
+    Uninstalling cuequivariance-torch-0.11.1:
+      Successfully uninstalled cuequivariance-torch-0.11.1
+
+Successfully installed cuequivariance-torch-0.13.0 mcequivariance-lite-0.1.0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.

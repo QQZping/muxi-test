@@ -1,0 +1,20 @@
+{
+  "title": "CRYSTAL STRUCTURE OF SARS-COV-2 SPIKE RECEPTOR-BINDING DOMAIN BOUND WITH ACE2",
+  "badge": "6M0J",
+  "stat": "蛋白质原子 6419 · 杂原子 152",
+  "chains": "链 A\n597 aa\n链 E\n194 aa",
+  "canvas": 1,
+  "png_bytes": 218728,
+  "rotate_changed": true,
+  "chain_button_count": 2,
+  "chain_toggle_changed": true,
+  "chain_class_before_after": [
+    "chain-btn active",
+    "chain-btn active off"
+  ],
+  "rep_switch": true,
+  "external_requests": [],
+  "page_errors": [],
+  "console_errors": [],
+  "id_match": true
+}

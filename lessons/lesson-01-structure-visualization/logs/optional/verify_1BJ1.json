@@ -1,0 +1,20 @@
+{
+  "title": "VASCULAR ENDOTHELIAL GROWTH FACTOR IN COMPLEX WITH A NEUTRALIZING ANTIBODY",
+  "badge": "1BJ1",
+  "stat": "蛋白质原子 8136 · 杂原子 558",
+  "chains": "链 H\n218 aa\n链 J\n213 aa\n链 K\n218 aa\n链 L\n213 aa\n链 V\n94 aa\n链 W\n94 aa",
+  "canvas": 1,
+  "png_bytes": 206058,
+  "rotate_changed": true,
+  "chain_button_count": 6,
+  "chain_toggle_changed": true,
+  "chain_class_before_after": [
+    "chain-btn active",
+    "chain-btn active off"
+  ],
+  "rep_switch": true,
+  "external_requests": [],
+  "page_errors": [],
+  "console_errors": [],
+  "id_match": true
+}

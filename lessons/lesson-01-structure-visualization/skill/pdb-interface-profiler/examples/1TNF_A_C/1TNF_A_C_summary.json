@@ -1,0 +1,621 @@
+{
+  "receptor_chain": "A",
+  "partner_chains": [
+    "C"
+  ],
+  "cutoff_angstrom": 4.5,
+  "receptor_heavy_atoms": 1184,
+  "partner_heavy_atoms": 1184,
+  "receptor_residues_total": 152,
+  "partner_residues_total": 152,
+  "contact_pairs": 56,
+  "receptor_interface_residues": 30,
+  "partner_interface_residues": 23,
+  "interface_centroid": [
+    18.78,
+    56.44,
+    45.18
+  ],
+  "min_contact_distance": 2.695,
+  "polar_pairs_le_3.5A": 11,
+  "salt_bridge_pairs_le_4.0A": 0,
+  "chains_available": {
+    "A": {
+      "atoms": 1184,
+      "residues": 152
+    },
+    "B": {
+      "atoms": 1184,
+      "residues": 152
+    },
+    "C": {
+      "atoms": 1184,
+      "residues": 152
+    }
+  },
+  "residues": [
+    {
+      "chain": "A",
+      "resi": "112",
+      "resn": "LYS",
+      "side": "receptor",
+      "contacts": 4,
+      "min_distance": 2.905579460279821,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "115",
+      "resn": "TYR",
+      "side": "receptor",
+      "contacts": 4,
+      "min_distance": 3.529728034849142,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "8",
+      "resn": "PRO",
+      "side": "receptor",
+      "contacts": 3,
+      "min_distance": 3.144635749971686,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "34",
+      "resn": "ASN",
+      "side": "receptor",
+      "contacts": 3,
+      "min_distance": 3.3355908022417853,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "117",
+      "resn": "PRO",
+      "side": "receptor",
+      "contacts": 3,
+      "min_distance": 3.46078025884337,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "119",
+      "resn": "TYR",
+      "side": "receptor",
+      "contacts": 3,
+      "min_distance": 3.2689271940500615,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "148",
+      "resn": "GLY",
+      "side": "receptor",
+      "contacts": 3,
+      "min_distance": 2.9255702008326523,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "155",
+      "resn": "ILE",
+      "side": "receptor",
+      "contacts": 3,
+      "min_distance": 3.4749890647309973,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "6",
+      "resn": "ARG",
+      "side": "receptor",
+      "contacts": 2,
+      "min_distance": 2.6949962894223045,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "15",
+      "resn": "HIS",
+      "side": "receptor",
+      "contacts": 2,
+      "min_distance": 3.4017060425615897,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "57",
+      "resn": "LEU",
+      "side": "receptor",
+      "contacts": 2,
+      "min_distance": 4.101798264176331,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "59",
+      "resn": "TYR",
+      "side": "receptor",
+      "contacts": 2,
+      "min_distance": 3.0596172963297237,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "61",
+      "resn": "GLN",
+      "side": "receptor",
+      "contacts": 2,
+      "min_distance": 3.636152637060223,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "104",
+      "resn": "GLU",
+      "side": "receptor",
+      "contacts": 2,
+      "min_distance": 2.741726645747172,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "113",
+      "resn": "PRO",
+      "side": "receptor",
+      "contacts": 2,
+      "min_distance": 2.9374242117882794,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "151",
+      "resn": "TYR",
+      "side": "receptor",
+      "contacts": 2,
+      "min_distance": 3.0734459487682546,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "7",
+      "resn": "THR",
+      "side": "receptor",
+      "contacts": 1,
+      "min_distance": 3.7252699231062465,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "9",
+      "resn": "SER",
+      "side": "receptor",
+      "contacts": 1,
+      "min_distance": 4.170512798205996,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "13",
+      "resn": "VAL",
+      "side": "receptor",
+      "contacts": 1,
+      "min_distance": 3.7380266184177917,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "36",
+      "resn": "LEU",
+      "side": "receptor",
+      "contacts": 1,
+      "min_distance": 4.3185582084765235,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "63",
+      "resn": "LEU",
+      "side": "receptor",
+      "contacts": 1,
+      "min_distance": 4.266249992675067,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "98",
+      "resn": "LYS",
+      "side": "receptor",
+      "contacts": 1,
+      "min_distance": 4.223265324366917,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "101",
+      "resn": "CYS",
+      "side": "receptor",
+      "contacts": 1,
+      "min_distance": 4.483244918582969,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "103",
+      "resn": "ARG",
+      "side": "receptor",
+      "contacts": 1,
+      "min_distance": 4.039655183304639,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "109",
+      "resn": "ALA",
+      "side": "receptor",
+      "contacts": 1,
+      "min_distance": 4.080278544413357,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "114",
+      "resn": "TRP",
+      "side": "receptor",
+      "contacts": 1,
+      "min_distance": 4.394788049496816,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "116",
+      "resn": "GLU",
+      "side": "receptor",
+      "contacts": 1,
+      "min_distance": 4.10795180108044,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "143",
+      "resn": "LEU",
+      "side": "receptor",
+      "contacts": 1,
+      "min_distance": 3.733194208717252,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "146",
+      "resn": "GLU",
+      "side": "receptor",
+      "contacts": 1,
+      "min_distance": 3.294380670171556,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "A",
+      "resi": "157",
+      "resn": "LEU",
+      "side": "receptor",
+      "contacts": 1,
+      "min_distance": 3.897475464964469,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "55",
+      "resn": "LEU",
+      "side": "partner",
+      "contacts": 5,
+      "min_distance": 3.7255490870474364,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "97",
+      "resn": "ILE",
+      "side": "partner",
+      "contacts": 4,
+      "min_distance": 3.294380670171556,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "98",
+      "resn": "LYS",
+      "side": "partner",
+      "contacts": 4,
+      "min_distance": 3.787863513908601,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "102",
+      "resn": "GLN",
+      "side": "partner",
+      "contacts": 4,
+      "min_distance": 2.8063531495519274,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "125",
+      "resn": "GLN",
+      "side": "partner",
+      "contacts": 4,
+      "min_distance": 2.6949962894223045,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "157",
+      "resn": "LEU",
+      "side": "partner",
+      "contacts": 4,
+      "min_distance": 3.4749890647309973,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "99",
+      "resn": "SER",
+      "side": "partner",
+      "contacts": 3,
+      "min_distance": 3.847221075009849,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "103",
+      "resn": "ARG",
+      "side": "partner",
+      "contacts": 3,
+      "min_distance": 2.741726645747172,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "123",
+      "resn": "VAL",
+      "side": "partner",
+      "contacts": 3,
+      "min_distance": 3.0596172963297237,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "73",
+      "resn": "HIS",
+      "side": "partner",
+      "contacts": 2,
+      "min_distance": 2.9374242117882794,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "93",
+      "resn": "LEU",
+      "side": "partner",
+      "contacts": 2,
+      "min_distance": 2.9255702008326523,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "94",
+      "resn": "LEU",
+      "side": "partner",
+      "contacts": 2,
+      "min_distance": 3.3165714224180345,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "95",
+      "resn": "SER",
+      "side": "partner",
+      "contacts": 2,
+      "min_distance": 3.1192648172285695,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "96",
+      "resn": "ALA",
+      "side": "partner",
+      "contacts": 2,
+      "min_distance": 3.8654184766982222,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "121",
+      "resn": "GLY",
+      "side": "partner",
+      "contacts": 2,
+      "min_distance": 3.0734459487682546,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "122",
+      "resn": "GLY",
+      "side": "partner",
+      "contacts": 2,
+      "min_distance": 4.056320623422171,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "124",
+      "resn": "PHE",
+      "side": "partner",
+      "contacts": 2,
+      "min_distance": 3.3355908022417853,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "54",
+      "resn": "GLY",
+      "side": "partner",
+      "contacts": 1,
+      "min_distance": 3.332815776486904,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "57",
+      "resn": "LEU",
+      "side": "partner",
+      "contacts": 1,
+      "min_distance": 4.446869573081718,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "75",
+      "resn": "LEU",
+      "side": "partner",
+      "contacts": 1,
+      "min_distance": 3.652572381212999,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "101",
+      "resn": "CYS",
+      "side": "partner",
+      "contacts": 1,
+      "min_distance": 2.905579460279821,
+      "polar": true,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "119",
+      "resn": "TYR",
+      "side": "partner",
+      "contacts": 1,
+      "min_distance": 3.4649111099709304,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    },
+    {
+      "chain": "C",
+      "resi": "120",
+      "resn": "LEU",
+      "side": "partner",
+      "contacts": 1,
+      "min_distance": 3.636152637060223,
+      "polar": false,
+      "salt_bridge": false,
+      "het": false
+    }
+  ]
+}

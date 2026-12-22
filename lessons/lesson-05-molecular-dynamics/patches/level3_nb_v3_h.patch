@@ -1,0 +1,15 @@
+--- source_original/v3_tile/nb_v3.h	2026-12-22 16:59:26.441395836 +0800
++++ optimized/level3/nb_kernel_lab/v3_tile/nb_v3.h	2026-12-22 16:59:26.510226350 +0800
+@@ -11,8 +11,10 @@
+ struct TileList {
+     int2*   d_tiles       = nullptr;   // 相互作用的 block 对 (x, y)，x >= y
+     int*    d_numTiles    = nullptr;   // device 端计数器，力 kernel 直接读取
+-    float4* d_blockCenter = nullptr;   // 每个 block 的包围球中心
+-    float*  d_blockRadius = nullptr;   // 每个 block 的包围球半径
++    float4* d_blockCenter = nullptr;   // 每个 block 的包围球中心（保留）
++    float*  d_blockRadius = nullptr;   // 每个 block 的包围球半径（保留）
++    float4* d_blockMin    = nullptr;   // [Level-3 opt] 每个 block 的 AABB min xyz
++    float4* d_blockMax    = nullptr;   // [Level-3 opt] 每个 block 的 AABB max xyz
+     int     numBlocks     = 0;
+     int     numTiles      = 0;         // host 端副本，用于配置 kernel 启动参数
+ };

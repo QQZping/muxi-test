@@ -1,0 +1,24 @@
+Initializing full Boltz-2, cuEquivariance=False, device=cuda, dtype=bf16
+Features ready: tokens=512, MSA rows=16, atoms=2560/2560; output=/data/AI4S-Practice/lesson-03/outputs/full-torch-20261221T163921380093Z
+Warmup 1: 17317.424 ms
+Warmup 2: 16566.058 ms
+Warmup 3: 16576.445 ms
+Warmup 4: 16550.822 ms
+Warmup 5: 16550.553 ms
+Warmup 6: 16553.753 ms
+Warmup stable: median drift=0.15%, recent spread=0.02%
+Run 1/10: 16553.535 ms; coordinates and confidence finite
+Run 2/10: 16561.392 ms; coordinates and confidence finite
+Run 3/10: 16550.916 ms; coordinates and confidence finite
+Run 4/10: 16560.744 ms; coordinates and confidence finite
+Run 5/10: 16552.654 ms; coordinates and confidence finite
+Run 6/10: 16556.919 ms; coordinates and confidence finite
+Run 7/10: 16551.274 ms; coordinates and confidence finite
+Run 8/10: 16559.946 ms; coordinates and confidence finite
+Run 9/10: 16557.848 ms; coordinates and confidence finite
+Run 10/10: 16564.603 ms; coordinates and confidence finite
+Profiling model E2E 1/1 (separate from timings)
+Saved profiler table: /data/AI4S-Practice/lesson-03/outputs/full-torch-20261221T163921380093Z/profile-01.txt; trace: /data/AI4S-Practice/lesson-03/outputs/full-torch-20261221T163921380093Z/trace-01.json.gz
+Mean model E2E: 16556.983 ms; median: 16557.384 ms
+Peak allocated: 3.875 GiB; reserved: 4.385 GiB
+Saved results: /data/AI4S-Practice/lesson-03/outputs/full-torch-20261221T163921380093Z

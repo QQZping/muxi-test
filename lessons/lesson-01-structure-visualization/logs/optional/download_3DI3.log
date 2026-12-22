@@ -1,0 +1,15 @@
+{
+  "pdb_id": "3DI3",
+  "header_id": "3DI3",
+  "title": "CRYSTAL STRUCTURE OF THE COMPLEX OF HUMAN INTERLEUKIN-7 WITH GLYCOSYLATED HUMAN INTERLEUKIN-7 RECEPTOR ALPHA ECTODOMAIN",
+  "atom_hetatm_records": 2500,
+  "chains": {
+    "A": 870,
+    "B": 1547,
+    "C": 28,
+    "D": 28,
+    "E": 27
+  },
+  "output": "/workspace/AI4S-Practice/lesson-01/outputs/3DI3.pdb",
+  "bytes": 256365
+}

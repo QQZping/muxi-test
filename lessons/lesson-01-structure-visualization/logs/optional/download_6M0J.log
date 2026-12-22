@@ -1,0 +1,12 @@
+{
+  "pdb_id": "6M0J",
+  "header_id": "6M0J",
+  "title": "CRYSTAL STRUCTURE OF SARS-COV-2 SPIKE RECEPTOR-BINDING DOMAIN BOUND WITH ACE2",
+  "atom_hetatm_records": 6571,
+  "chains": {
+    "A": 5006,
+    "E": 1565
+  },
+  "output": "/workspace/AI4S-Practice/lesson-01/outputs/6M0J.pdb",
+  "bytes": 583929
+}

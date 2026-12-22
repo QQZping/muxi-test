@@ -1,0 +1,20 @@
+{
+  "title": "STRUCTURE OF HUMAN PD-L1 IN COMPLEX WITH INHIBITOR",
+  "badge": "5O45",
+  "stat": "蛋白质原子 2421 · 杂原子 484",
+  "chains": "链 A\n129 aa\n链 B · 配体\n8 aa",
+  "canvas": 1,
+  "png_bytes": 144608,
+  "rotate_changed": true,
+  "chain_button_count": 2,
+  "chain_toggle_changed": true,
+  "chain_class_before_after": [
+    "chain-btn active",
+    "chain-btn active off"
+  ],
+  "rep_switch": true,
+  "external_requests": [],
+  "page_errors": [],
+  "console_errors": [],
+  "id_match": true
+}

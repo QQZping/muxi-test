@@ -1,0 +1,20 @@
+{
+  "title": "CRYSTAL STRUCTURE OF THE COMPLEX OF HUMAN INTERLEUKIN-7 WITH GLYCOSYLATED HUMAN INTERLEUKIN-7 RECEPTOR ALPHA ECTODOMAIN",
+  "badge": "3DI3",
+  "stat": "蛋白质原子 2402 · 杂原子 98",
+  "chains": "链 A\n118 aa\n链 B\n193 aa\n链 C · 配体\n2 杂原子\n链 D · 配体\n2 杂原子\n链 E · 配体\n2 杂原子",
+  "canvas": 1,
+  "png_bytes": 205056,
+  "rotate_changed": true,
+  "chain_button_count": 5,
+  "chain_toggle_changed": true,
+  "chain_class_before_after": [
+    "chain-btn active",
+    "chain-btn active off"
+  ],
+  "rep_switch": true,
+  "external_requests": [],
+  "page_errors": [],
+  "console_errors": [],
+  "id_match": true
+}

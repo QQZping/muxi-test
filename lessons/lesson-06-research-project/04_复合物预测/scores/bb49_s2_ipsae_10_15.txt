@@ -1,0 +1,6 @@
+
+Chn1 Chn2  PAE Dist  Type   ipSAE    ipSAE_d0chn ipSAE_d0dom  ipTM_af  ipTM_d0chn     pDockQ     pDockQ2    LIS       n0res  n0chn  n0dom   d0res   d0chn   d0dom  nres1   nres2   dist1   dist2  Model
+A    B     10   15   asym  0.156068    0.298658    0.255333    0.277    0.260930      0.2954     0.0666     0.1992      93    205    164    3.50    5.33    4.77     68      96      50      53   /workspace/AI4S-Practice/lesson-06/run/complexes/bb49_s2
+B    A     10   15   asym  0.096037    0.301783    0.255762    0.261    0.276978      0.2954     0.0620     0.2006      61    205    162    2.64    5.33    4.74    101      61      54      43   /workspace/AI4S-Practice/lesson-06/run/complexes/bb49_s2
+A    B     10   15   max   0.156068    0.301783    0.255762    0.277    0.276978      0.2954     0.0666     0.1999      93    205    162    3.50    5.33    4.74     68     101      50      54   /workspace/AI4S-Practice/lesson-06/run/complexes/bb49_s2
+

@@ -1,0 +1,25 @@
+cuEquivariance ops: /opt/conda/lib/python3.12/site-packages/cuequivariance_ops_torch/__init__.py (mcEquivariance, Triton only)
+Initializing full Boltz-2, cuEquivariance=True, device=cuda, dtype=bf16
+Features ready: tokens=512, MSA rows=16, atoms=2560/2560; output=/data/AI4S-Practice/lesson-03/outputs/full-cueq-20261221T164935071624Z
+Warmup 1: 38443.467 ms
+Warmup 2: 7500.472 ms
+Warmup 3: 7500.941 ms
+Warmup 4: 7521.611 ms
+Warmup 5: 7545.524 ms
+Warmup 6: 7545.457 ms
+Warmup stable: median drift=0.59%, recent spread=0.32%
+Run 1/10: 7543.832 ms; coordinates and confidence finite
+Run 2/10: 7544.450 ms; coordinates and confidence finite
+Run 3/10: 7544.323 ms; coordinates and confidence finite
+Run 4/10: 7548.399 ms; coordinates and confidence finite
+Run 5/10: 7545.761 ms; coordinates and confidence finite
+Run 6/10: 7548.737 ms; coordinates and confidence finite
+Run 7/10: 7547.446 ms; coordinates and confidence finite
+Run 8/10: 7550.895 ms; coordinates and confidence finite
+Run 9/10: 7555.045 ms; coordinates and confidence finite
+Run 10/10: 7551.133 ms; coordinates and confidence finite
+Profiling model E2E 1/1 (separate from timings)
+Saved profiler table: /data/AI4S-Practice/lesson-03/outputs/full-cueq-20261221T164935071624Z/profile-01.txt; trace: /data/AI4S-Practice/lesson-03/outputs/full-cueq-20261221T164935071624Z/trace-01.json.gz
+Mean model E2E: 7548.002 ms; median: 7547.923 ms
+Peak allocated: 3.875 GiB; reserved: 4.625 GiB
+Saved results: /data/AI4S-Practice/lesson-03/outputs/full-cueq-20261221T164935071624Z

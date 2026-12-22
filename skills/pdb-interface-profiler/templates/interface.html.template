@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>__TITLE__</title>
+<style>
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f8fafc;color:#0f172a}
+  header{padding:12px 18px;background:#fff;border-bottom:1px solid #e2e8f0;display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+  header h1{font-size:17px;margin:0}
+  #stat{font-size:12px;color:#475569}
+  #layout{display:flex;height:calc(100vh - 54px)}
+  #viewer{flex:1;position:relative;background:#fff}
+  aside{width:330px;padding:14px;overflow:auto;border-left:1px solid #e2e8f0;background:#fff}
+  aside h2{font-size:13px;margin:12px 0 6px;color:#334155}
+  .legend{font-size:12px;color:#475569;line-height:1.7}
+  .chip{display:inline-block;padding:1px 6px;border-radius:9px;font-size:11px;margin:2px 3px 2px 0;background:#e2e8f0}
+  .r{background:#fee2e2;color:#991b1b}.p{background:#ffedd5;color:#9a3412}
+  ol{padding-left:18px;margin:4px 0;font-size:12px;line-height:1.6}
+  footer{position:absolute;left:12px;bottom:10px;font-size:11px;color:#64748b;background:rgba(255,255,255,.85);padding:4px 8px;border-radius:6px}
+</style>
+</head>
+<body>
+<header><h1 id="title"></h1><span id="stat"></span></header>
+<div id="layout">
+  <div id="viewer"><footer>拖拽旋转 · 滚轮缩放 · 右键平移 · 红色=受体界面残基，橙色=伙伴界面残基</footer></div>
+  <aside>
+    <div class="legend">灰色为背景结构；卡通按链着色。<br>标记残基叠加红色（受体）/橙色（伙伴）棒状高亮。</div>
+    <h2>受体界面残基</h2><div id="rlist"></div>
+    <h2>伙伴界面残基</h2><div id="plist"></div>
+    <h2>几何统计</h2><div class="legend" id="stats"></div>
+  </aside>
+</div>
+<script>__LIB__</script>
+__PDB_JSON__
+<script>
+(function(){
+  const PD = window.__PDB__;
+  const S = __SUMMARY_JSON__;
+  document.getElementById('title').textContent = __TITLE_JSON__;
+  document.getElementById('stat').textContent = '接触残基对 ' + S.contact_pairs + ' · 受体界面残基 ' + S.receptor_interface_residues + ' · 伙伴界面残基 ' + S.partner_interface_residues;
+  document.getElementById('stats').innerHTML = '阈值 ' + S.cutoff_angstrom + ' Å<br>最近重原子距离 ' + S.min_contact_distance + ' Å<br>极性接触(≤3.5 Å) ' + S['polar_pairs_le_3.5A'] + ' 对<br>盐桥几何(≤4.0 Å) ' + S['salt_bridge_pairs_le_4.0A'] + ' 对<br>界面中心 [' + S.interface_centroid.join(', ') + ']';
+  const PALETTE = ['#64748b','#94a3b8','#7c8ea6','#a8a29e','#9ca3af','#8b95a5','#6b7280','#94a3b8'];
+  const chains = [...new Set(S.residues.map(r=>r.chain))];
+  const v = $3Dmol.createViewer('viewer', {backgroundColor:'white'});
+  v.addModel(PD, 'pdb');
+  chains.forEach((c,i)=>v.setStyle({chain:c},{cartoon:{color:PALETTE[i%PALETTE.length], opacity:0.55}}));
+  S.residues.forEach(r=>{
+    const color = r.side==='receptor' ? '#dc2626' : '#ea580c';
+    v.addStyle({chain:r.chain, resi:r.resi}, {stick:{color:color, radius:0.22}});
+  });
+  const mk = (list, side) => {
+    const el = document.getElementById(side==='receptor'?'rlist':'plist');
+    const rs = S.residues.filter(x=>x.side===side);
+    el.innerHTML = rs.length ? rs.map(r=>'<span class="chip '+(side==='receptor'?'r':'p')+'">'+r.chain+':'+r.resn+r.resi+' ('+r.contacts+')</span>').join('') : '无';
+  };
+  mk(S.residues,'receptor'); mk(S.residues,'partner');
+  v.zoomTo(); v.render();
+})();
+</script>
+</body>
+</html>

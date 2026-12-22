@@ -1,0 +1,107 @@
+{
+  "top": {
+    "rank": "1",
+    "candidate_id": "bb08_s4",
+    "backbone_id": "bb08",
+    "sequence_id": "4",
+    "binder_length": "68",
+    "proteinmpnn_score": "0.45588234066963196",
+    "status": "ok",
+    "ipSAE": "0.777699",
+    "scDockQ": "0.27375757906765064",
+    "ipTM": "0.9025653815592397",
+    "ipAE": "4.231265127043908",
+    "binder_pLDDT": "96.67026470588235",
+    "complex_confidence": "0.9466026425361633",
+    "CA_RMSD": "0.6118212905300471",
+    "fnat": "0.10344827586206896",
+    "iRMSD": "1.7148009603098635",
+    "LRMSD": "13.484949365907594",
+    "pDockQ": "0.3558",
+    "pDockQ2": "0.8709",
+    "complex_cif": "03_Boltz2_共折叠与打分/complexes/bb08_s4.cif",
+    "error": "",
+    "binder_sequence": "MSLYDVIDELCSKRTASAVLLVWKMGWSRREAAERVGLSPATVSRNIRRVVRACEERGIPISERLRRA",
+    "target_sequence": "NAFTVTVPKDLYVVEYGSNMTIECKFPVEKQLDLAALIVYWEMEDKNIIQFVHGEEDLKVQHSSYRQRARLLKDQLSLGNAALQITDVKLQDAGVYRCMISYGGADYKRITVKVNAPYAAALEHHHHHH",
+    "backbone_pdb": "01_RFDiffusion3_结构设计/backbones/bb08.pdb"
+  },
+  "second": {
+    "rank": "2",
+    "candidate_id": "bb08_s1",
+    "backbone_id": "bb08",
+    "sequence_id": "1",
+    "binder_length": "68",
+    "proteinmpnn_score": "0.45588234066963196",
+    "status": "ok",
+    "ipSAE": "0.769214",
+    "scDockQ": "0.2138626848743139",
+    "ipTM": "0.9007559867118088",
+    "ipAE": "4.408681845758747",
+    "binder_pLDDT": "94.39883823529411",
+    "complex_confidence": "0.9373572468757629",
+    "CA_RMSD": "0.9439364152650075",
+    "fnat": "0.10344827586206896",
+    "iRMSD": "1.738911392967751",
+    "LRMSD": "23.9939961957304",
+    "pDockQ": "0.3848",
+    "pDockQ2": "0.837",
+    "complex_cif": "03_Boltz2_共折叠与打分/complexes/bb08_s1.cif",
+    "error": "",
+    "binder_sequence": "MSIYDIIDELLDKRTASAVLMIWRMGWSRAEAAKAVGLSPATVSRNVRRVVEALRRRGVPISERLERA",
+    "target_sequence": "NAFTVTVPKDLYVVEYGSNMTIECKFPVEKQLDLAALIVYWEMEDKNIIQFVHGEEDLKVQHSSYRQRARLLKDQLSLGNAALQITDVKLQDAGVYRCMISYGGADYKRITVKVNAPYAAALEHHHHHH",
+    "backbone_pdb": "01_RFDiffusion3_结构设计/backbones/bb08.pdb"
+  },
+  "metrics": {
+    "ipSAE": {
+      "min": 0.0,
+      "mean": 0.28304952,
+      "max": 0.777699
+    },
+    "scDockQ": {
+      "min": 0.022762201206906238,
+      "mean": 0.15677232029564378,
+      "max": 0.4299611690609419
+    },
+    "ipTM": {
+      "min": 0.06574913974450673,
+      "mean": 0.41826114081389165,
+      "max": 0.9025653815592397
+    },
+    "ipAE": {
+      "min": 4.231265127043908,
+      "mean": 11.111479249081244,
+      "max": 22.592507391817783
+    },
+    "binder_pLDDT": {
+      "min": 57.304806451612905,
+      "mean": 84.28459826125271,
+      "max": 96.67026470588235
+    },
+    "CA_RMSD": {
+      "min": 0.5155676322298584,
+      "mean": 1.9085233715808476,
+      "max": 6.2072907442720195
+    }
+  },
+  "passed": [
+    "bb08_s4",
+    "bb08_s1",
+    "bb06_s3",
+    "bb06_s4",
+    "bb06_s5",
+    "bb06_s2",
+    "bb05_s2",
+    "bb08_s3",
+    "bb05_s3",
+    "bb02_s2",
+    "bb06_s1",
+    "bb02_s3",
+    "bb10_s1",
+    "bb05_s5",
+    "bb04_s3"
+  ],
+  "lengths": [
+    61,
+    82
+  ]
+}

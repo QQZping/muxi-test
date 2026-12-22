@@ -1,0 +1,14 @@
+{
+  "pdb_id": "1WWW",
+  "header_id": "1WWW",
+  "title": "NGF IN COMPLEX WITH DOMAIN 5 OF THE TRKA RECEPTOR",
+  "atom_hetatm_records": 3545,
+  "chains": {
+    "V": 919,
+    "W": 915,
+    "X": 862,
+    "Y": 849
+  },
+  "output": "/workspace/AI4S-Practice/lesson-01/outputs/1WWW.pdb",
+  "bytes": 323595
+}

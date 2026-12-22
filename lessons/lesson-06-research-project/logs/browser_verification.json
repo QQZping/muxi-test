@@ -1,0 +1,33 @@
+{
+  "browser": "Chromium (Playwright, SwiftShader WebGL)",
+  "html": "design_interactive.html",
+  "external_requests": [],
+  "errors": [],
+  "candidates": [
+    {
+      "id": "bb22_s2",
+      "metrics": "ipSAE ↑\n0.795\nipTM ↑\n0.899\nipAE (Å) ↓\n4.017\nbinder pLDDT ↑\n91.2\nscDockQ ↑\n0.268\nCA-RMSD (Å) ↓\n0.835\ncomplex confidence\n0.916",
+      "sequence_length": 65,
+      "selected": "bb22_s2"
+    },
+    {
+      "id": "bb18_s1",
+      "metrics": "ipSAE ↑\n0.767\nipTM ↑\n0.891\nipAE (Å) ↓\n4.109\nbinder pLDDT ↑\n81.0\nscDockQ ↑\n0.299\nCA-RMSD (Å) ↓\n0.757\ncomplex confidence\n0.887",
+      "sequence_length": 61,
+      "selected": "bb18_s1"
+    },
+    {
+      "id": "bb13_s1",
+      "metrics": "ipSAE ↑\n0.705\nipTM ↑\n0.858\nipAE (Å) ↓\n5.124\nbinder pLDDT ↑\n94.8\nscDockQ ↑\n0.499\nCA-RMSD (Å) ↓\n0.650\ncomplex confidence\n0.933",
+      "sequence_length": 76,
+      "selected": "bb13_s1"
+    }
+  ],
+  "candidate_count": 3,
+  "canvas_count": 1,
+  "chain_A_toggle": {
+    "before": "chain",
+    "after": "chain off"
+  },
+  "representation_after_switch": "stick"
+}

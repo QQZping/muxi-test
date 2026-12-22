@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#050816"/><stop offset="100%" stop-color="#0a0a1f"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/><stop offset="50%" stop-color="#818cf8"/><stop offset="100%" stop-color="#e879f9"/>
+    </linearGradient>
+    <filter id="pg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="pgrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#38bdf8" stroke-opacity="0.055"/></pattern>
+  </defs>
+  <rect width="1200" height="390" rx="18" fill="url(#pbg)"/>
+  <rect width="1200" height="390" rx="18" fill="url(#pgrid)"/>
+  <text x="40" y="46" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#64748b" letter-spacing="2">PIPELINE // SIX-STAGE AI4S WORKFLOW</text>
+  <text x="1160" y="46" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#475569">REAL RUNS · REAL METRICS</text>
+
+  <!-- connector -->
+  <line x1="70" y1="220" x2="1130" y2="220" stroke="#1e293b" stroke-width="2"/>
+  <line x1="70" y1="220" x2="1130" y2="220" stroke="url(#flow)" stroke-width="2" stroke-dasharray="10 14" opacity="0.8">
+    <animate attributeName="stroke-dashoffset" from="48" to="0" dur="1.8s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- cards -->
+  <g font-family="'Inter','Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+    <!-- 01 -->
+    <g transform="translate(40,86)">
+      <rect width="170" height="268" rx="14" fill="#0b1226" stroke="#1e3a5f"/>
+      <rect width="170" height="4" rx="2" fill="#22d3ee"/>
+      <text x="16" y="34" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#22d3ee">01 / FOUNDATION</text>
+      <circle cx="85" cy="86" r="26" fill="none" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1.5"/>
+      <path d="M70 86 C78 66, 92 106, 100 86 M70 78 H100 M70 94 H100" stroke="#67e8f9" stroke-width="1.6" fill="none"/>
+      <text x="16" y="146" font-size="16" font-weight="700" fill="#f1f5f9">结构下载与</text>
+      <text x="16" y="166" font-size="16" font-weight="700" fill="#f1f5f9">离线可视化</text>
+      <text x="16" y="190" font-size="11.5" fill="#94a3b8">RCSB PDB → 3Dmol.js</text>
+      <text x="16" y="206" font-size="11.5" fill="#94a3b8">self-contained HTML</text>
+      <text x="16" y="242" font-family="'JetBrains Mono',Consolas,monospace" font-size="20" font-weight="700" fill="#5eead4">6+2</text>
+      <text x="16" y="258" font-size="10.5" fill="#64748b">proteins · interfaces</text>
+    </g>
+    <!-- 02 -->
+    <g transform="translate(225,86)">
+      <rect width="170" height="268" rx="14" fill="#0b1226" stroke="#1e3a5f"/>
+      <rect width="170" height="4" rx="2" fill="#38bdf8"/>
+      <text x="16" y="34" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#38bdf8">02 / MODEL MESH</text>
+      <circle cx="85" cy="86" r="26" fill="none" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5"/>
+      <g stroke="#7dd3fc" stroke-width="1.8" fill="#38bdf8"><circle cx="75" cy="76" r="4"/><circle cx="97" cy="80" r="4"/><circle cx="80" cy="98" r="4"/><path d="M75 76L97 80L80 98Z" fill="none"/></g>
+      <text x="16" y="146" font-size="16" font-weight="700" fill="#f1f5f9">模型服务</text>
+      <text x="16" y="166" font-size="16" font-weight="700" fill="#f1f5f9">领域微服务</text>
+      <text x="16" y="190" font-size="11.5" fill="#94a3b8">RFDiffusion3 · MPNN</text>
+      <text x="16" y="206" font-size="11.5" fill="#94a3b8">Boltz-2 · MIM API</text>
+      <text x="16" y="242" font-family="'JetBrains Mono',Consolas,monospace" font-size="20" font-weight="700" fill="#38bdf8">50×4</text>
+      <text x="16" y="258" font-size="10.5" fill="#64748b">15/50 screen pass</text>
+    </g>
+    <!-- 03 -->
+    <g transform="translate(410,86)">
+      <rect width="170" height="268" rx="14" fill="#0b1226" stroke="#1e3a5f"/>
+      <rect width="170" height="4" rx="2" fill="#818cf8"/>
+      <text x="16" y="34" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#818cf8">03 / OPTIMIZE</text>
+      <circle cx="85" cy="86" r="26" fill="none" stroke="#818cf8" stroke-opacity="0.6" stroke-width="1.5"/>
+      <path d="M72 96 L82 82 L90 88 L100 72" stroke="#a5b4fc" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <text x="16" y="146" font-size="16" font-weight="700" fill="#f1f5f9">推理性能剖析</text>
+      <text x="16" y="166" font-size="16" font-weight="700" fill="#f1f5f9">与加速</text>
+      <text x="16" y="190" font-size="11.5" fill="#94a3b8">Boltz-2 + mcEquivariance</text>
+      <text x="16" y="206" font-size="11.5" fill="#94a3b8">Perfetto · Triton kernels</text>
+      <text x="16" y="242" font-family="'JetBrains Mono',Consolas,monospace" font-size="20" font-weight="700" fill="#a5b4fc">2.19×</text>
+      <text x="16" y="258" font-size="10.5" fill="#64748b">16.56s → 7.55s E2E</text>
+    </g>
+    <!-- 04 -->
+    <g transform="translate(595,86)">
+      <rect width="170" height="268" rx="14" fill="#0b1226" stroke="#1e3a5f"/>
+      <rect width="170" height="4" rx="2" fill="#c084fc"/>
+      <text x="16" y="34" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#c084fc">04 / SKILL FORGE</text>
+      <circle cx="85" cy="86" r="26" fill="none" stroke="#c084fc" stroke-opacity="0.6" stroke-width="1.5"/>
+      <g fill="none" stroke="#d8b4fe" stroke-width="1.8"><path d="M76 74H94L100 80V98H76Z"/><path d="M82 86H94M82 92H90"/></g>
+      <text x="16" y="146" font-size="16" font-weight="700" fill="#f1f5f9">科研 Skill</text>
+      <text x="16" y="166" font-size="16" font-weight="700" fill="#f1f5f9">开发与复折叠复核</text>
+      <text x="16" y="190" font-size="11.5" fill="#94a3b8">rank-designs skill</text>
+      <text x="16" y="206" font-size="11.5" fill="#94a3b8">top-candidate recheck</text>
+      <text x="16" y="242" font-family="'JetBrains Mono',Consolas,monospace" font-size="20" font-weight="700" fill="#d8b4fe">2</text>
+      <text x="16" y="258" font-size="10.5" fill="#64748b">skills · 3 re-folds</text>
+    </g>
+    <!-- 05 -->
+    <g transform="translate(780,86)">
+      <rect width="170" height="268" rx="14" fill="#0b1226" stroke="#1e3a5f"/>
+      <rect width="170" height="4" rx="2" fill="#e879f9"/>
+      <text x="16" y="34" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#e879f9">05 / CUDA KERNEL</text>
+      <circle cx="85" cy="86" r="26" fill="none" stroke="#e879f9" stroke-opacity="0.6" stroke-width="1.5"/>
+      <g fill="none" stroke="#f0abfc" stroke-width="1.8"><rect x="73" y="74" width="24" height="24" rx="4"/><path d="M79 74V68M85 74V68M91 74V68M79 104V98M85 104V98M91 104V98M73 80H67M73 86H67M73 92H67M97 80H103M97 86H103M97 92H103"/></g>
+      <text x="16" y="146" font-size="16" font-weight="700" fill="#f1f5f9">分子动力学</text>
+      <text x="16" y="166" font-size="16" font-weight="700" fill="#f1f5f9">非键力 GPU 加速</text>
+      <text x="16" y="190" font-size="11.5" fill="#94a3b8">neighbor list · tile warp</text>
+      <text x="16" y="206" font-size="11.5" fill="#94a3b8">cell list · AABB pruning</text>
+      <text x="16" y="242" font-family="'JetBrains Mono',Consolas,monospace" font-size="20" font-weight="700" fill="#f0abfc">10.39×</text>
+      <text x="16" y="258" font-size="10.5" fill="#64748b">v2 vs v1 force · 1.94× v3</text>
+    </g>
+    <!-- 06 -->
+    <g transform="translate(965,86)">
+      <rect width="170" height="268" rx="14" fill="#0b1226" stroke="#1e3a5f"/>
+      <rect width="170" height="4" rx="2" fill="#fb7185"/>
+      <text x="16" y="34" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#fb7185">06 / RESEARCH</text>
+      <circle cx="85" cy="86" r="26" fill="none" stroke="#fb7185" stroke-opacity="0.6" stroke-width="1.5"/>
+      <g stroke="#fda4af" stroke-width="1.7" fill="none"><path d="M74 98 C78 82, 88 78, 96 72"/><path d="M94 72 L98 68 M74 98 L70 102"/><circle cx="92" cy="86" r="2.2" fill="#fda4af"/><circle cx="80" cy="90" r="2.2" fill="#fda4af"/></g>
+      <text x="16" y="146" font-size="16" font-weight="700" fill="#f1f5f9">研究项目</text>
+      <text x="16" y="166" font-size="16" font-weight="700" fill="#f1f5f9">结合体全流程设计</text>
+      <text x="16" y="190" font-size="11.5" fill="#94a3b8">50 backbones × 4 seqs</text>
+      <text x="16" y="206" font-size="11.5" fill="#94a3b8">200 Boltz-2 predictions</text>
+      <text x="16" y="242" font-family="'JetBrains Mono',Consolas,monospace" font-size="20" font-weight="700" fill="#fda4af">58/200</text>
+      <text x="16" y="258" font-size="10.5" fill="#64748b">29% screen pass · top 0.795</text>
+    </g>
+  </g>
+</svg>

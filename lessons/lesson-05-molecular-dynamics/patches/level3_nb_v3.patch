@@ -1,0 +1,105 @@
+--- source_original/v3_tile/nb_v3.cu	2026-12-22 16:59:26.441369270 +0800
++++ optimized/level3/nb_kernel_lab/v3_tile/nb_v3.cu	2026-12-22 16:59:26.510195548 +0800
+@@ -54,7 +54,9 @@
+ // ============================================================
+ __global__ void findBlockBoundsKernel(const float4* __restrict__ pos, int N,
+                                       float4* __restrict__ blockCenter,
+-                                      float* __restrict__ blockRadius) {
++                                      float* __restrict__ blockRadius,
++                                      float4* __restrict__ blockMin,
++                                      float4* __restrict__ blockMax) {
+     int  block = blockIdx.x;
+     int  atom  = block * TILE_SIZE + threadIdx.x;   // blockDim.x == TILE_SIZE
+     bool valid = atom < N;
+@@ -99,16 +101,28 @@
+     if (threadIdx.x == 0) {
+         blockCenter[block] = make_float4(center.x, center.y, center.z, 0.0f);
+         blockRadius[block] = sqrtf(r2);
++        blockMin[block] = make_float4(mn.x, mn.y, mn.z, 0.0f);
++        blockMax[block] = make_float4(mx.x, mx.y, mx.z, 0.0f);
+     }
+ }
+ 
++// [Level-3 opt] exact periodic gap between two axis intervals
++__device__ __forceinline__ float axisGap(float amin, float amax,
++                                         float bmin, float bmax, float box) {
++    float g0 = fmaxf(0.0f, fmaxf(amin - bmax, bmin - amax));
++    float gL = fmaxf(0.0f, fmaxf(amin - (bmax - box), (bmin - box) - amax));
++    float gR = fmaxf(0.0f, fmaxf(amin - (bmax + box), (bmin + box) - amax));
++    return fminf(g0, fminf(gL, gR));
++}
++
+ // ============================================================
+ // kernel 2：枚举所有上三角 block 对 (x >= y)，
+-// 包围球距离小于 rc 的保留为"相互作用 tile"。
++// [Level-3 opt] 用周期 AABB 最小间距替代包围球和半径的保守判据：
++//   仅当 AABB 最小距离 < rc 时保留 tile，剪枝更紧、tile 数更少。
+ // ============================================================
+-__global__ void buildTileListKernel(const float4* __restrict__ blockCenter,
+-                                    const float* __restrict__ blockRadius,
+-                                    int numBlocks, float box, float invBox, float rc,
++__global__ void buildTileListKernel(const float4* __restrict__ blockMin,
++                                    const float4* __restrict__ blockMax,
++                                    int numBlocks, float box, float rc,
+                                     int2* __restrict__ tiles,
+                                     int* __restrict__ tileCount) {
+     // block 对总数（含对角）：numBlocks*(numBlocks+1)/2，grid-stride 循环覆盖。
+@@ -126,16 +140,15 @@
+             x = (int) (idx - (long long) y * numBlocks + (long long) y * (y + 1) / 2);
+         }
+ 
+-        // 第 2 步：包围球预筛选。
+-        // 两个 block 的中心距离（minimum image）减去各自半径，
+-        // 若仍小于 rc，则两个 block 之间可能存在相互作用的原子对，
+-        // 整个 tile 保留；否则整块跳过（一次判断排除 4096 对）。
+-        float4 cx = blockCenter[x];
+-        float4 cy = blockCenter[y];
+-        float3 d  = minimumImage(make_float3(cx.x - cy.x, cx.y - cy.y, cx.z - cy.z),
+-                                 box, invBox);
+-        float dist = sqrtf(d.x * d.x + d.y * d.y + d.z * d.z);
+-        if (dist - blockRadius[x] - blockRadius[y] < rc) {
++        // 第 2 步：[Level-3 opt] 周期 AABB 预筛选。
++        // 对 x/y/z 各轴求两个区间在 0/±box 平移下的最小间隙，
++        // 若三轴间隙平方和 < rc^2 才保留 tile（比球-半径判据更紧）。
++        float4 amin = blockMin[x], amax = blockMax[x];
++        float4 bmin = blockMin[y], bmax = blockMax[y];
++        float gx = axisGap(amin.x, amax.x, bmin.x, bmax.x, box);
++        float gy = axisGap(amin.y, amax.y, bmin.y, bmax.y, box);
++        float gz = axisGap(amin.z, amax.z, bmin.z, bmax.z, box);
++        if (gx * gx + gy * gy + gz * gz < rc * rc) {
+             // 第 3 步：追加到 tile 列表。atomicAdd 取得写入位置，
+             // 各线程并发追加互不冲突（列表内顺序不确定，但不影响正确性）。
+             int t = atomicAdd(tileCount, 1);
+@@ -277,8 +290,11 @@
+     // kernel 1：计算每个 block 的包围球。
+     CUDA_CHECK(cudaMalloc(&tl.d_blockCenter, tl.numBlocks * sizeof(float4)));
+     CUDA_CHECK(cudaMalloc(&tl.d_blockRadius, tl.numBlocks * sizeof(float)));
++    CUDA_CHECK(cudaMalloc(&tl.d_blockMin, tl.numBlocks * sizeof(float4)));
++    CUDA_CHECK(cudaMalloc(&tl.d_blockMax, tl.numBlocks * sizeof(float4)));
+     findBlockBoundsKernel<<<tl.numBlocks, TILE_SIZE>>>(d_pos, p.N,
+-                                                       tl.d_blockCenter, tl.d_blockRadius);
++                                                       tl.d_blockCenter, tl.d_blockRadius,
++                                                       tl.d_blockMin, tl.d_blockMax);
+ 
+     // tile 数上界就是全部上三角 block 对，按上界分配显存。
+     long long maxTiles = (long long) tl.numBlocks * (tl.numBlocks + 1) / 2;
+@@ -290,8 +306,8 @@
+     int threads = 256;
+     long long blocks = (maxTiles + threads - 1) / threads;
+     if (blocks > 65535) blocks = 65535;
+-    buildTileListKernel<<<(int) blocks, threads>>>(tl.d_blockCenter, tl.d_blockRadius,
+-                                                   tl.numBlocks, p.box, p.invBox, p.rc,
++    buildTileListKernel<<<(int) blocks, threads>>>(tl.d_blockMin, tl.d_blockMax,
++                                                   tl.numBlocks, p.box, p.rc,
+                                                    tl.d_tiles, tl.d_numTiles);
+     // 把 tile 数拷回 host，用于力 kernel 的启动配置。
+     CUDA_CHECK(cudaMemcpy(&tl.numTiles, tl.d_numTiles, sizeof(int), cudaMemcpyDeviceToHost));
+@@ -303,6 +319,8 @@
+     cudaFree(tl.d_numTiles);
+     cudaFree(tl.d_blockCenter);
+     cudaFree(tl.d_blockRadius);
++    cudaFree(tl.d_blockMin);
++    cudaFree(tl.d_blockMax);
+     tl = TileList();
+ }
+ 

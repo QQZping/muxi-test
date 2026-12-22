@@ -1,0 +1,101 @@
+[rfd] to generate: 0/10
+[mpnn] to design: 0/10
+[boltz] candidates: 50
+[boltz] to run: 44
+[boltz] bb02_s3 done wall=18.215s conf=[0.8801056146621704] (1/44)
+[boltz] bb02_s4 done wall=18.929s conf=[0.8855141997337341] (2/44)
+[boltz] bb02_s2 done wall=27.275s conf=[0.9079625010490417] (3/44)
+[boltz] bb02_s5 done wall=30.94s conf=[0.8954251408576965] (4/44)
+[boltz] bb03_s1 done wall=16.163s conf=[0.7840347290039062] (5/44)
+[boltz] bb03_s3 done wall=18.62s conf=[0.8197459578514099] (6/44)
+[boltz] bb03_s2 done wall=31.699s conf=[0.7990252375602722] (7/44)
+[boltz] bb03_s5 done wall=22.583s conf=[0.7912223935127258] (8/44)
+[boltz] bb03_s4 done wall=31.886s conf=[0.787263035774231] (9/44)
+[boltz] bb04_s2 done wall=18.546s conf=[0.878774106502533] (10/44)
+[boltz] bb04_s1 done wall=27.861s conf=[0.787242591381073] (11/44)
+[boltz] bb04_s3 done wall=22.128s conf=[0.853698194026947] (12/44)
+[boltz] bb04_s5 done wall=15.608s conf=[0.7282258868217468] (13/44)
+[boltz] bb04_s4 done wall=23.772s conf=[0.770760715007782] (14/44)
+[boltz] bb05_s2 done wall=17.399s conf=[0.9056575894355774] (15/44)
+[boltz] bb05_s1 done wall=25.173s conf=[0.8707495927810669] (16/44)
+[boltz] bb05_s4 done wall=15.947s conf=[0.7635793089866638] (17/44)
+[boltz] bb05_s3 done wall=29.585s conf=[0.9063034057617188] (18/44)
+[boltz] bb05_s5 done wall=19.395s conf=[0.8961334228515625] (19/44)
+[boltz] bb06_s2 done wall=17.034s conf=[0.9150724411010742] (20/44)
+[boltz] bb06_s1 done wall=26.799s conf=[0.8730835914611816] (21/44)
+[boltz] bb06_s3 done wall=15.017s conf=[0.9349116683006287] (22/44)
+[boltz] bb06_s4 done wall=16.669s conf=[0.9084364175796509] (23/44)
+[boltz] bb06_s5 done wall=25.957s conf=[0.9175114035606384] (24/44)
+[boltz] bb07_s1 done wall=20.456s conf=[0.6461586952209473] (25/44)
+[boltz] bb07_s2 done wall=17.287s conf=[0.7273234128952026] (26/44)
+[boltz] bb07_s5 done wall=16.385s conf=[0.6826583743095398] (27/44)
+[boltz] bb07_s3 done wall=30.808s conf=[0.8939493298530579] (28/44)
+[boltz] bb08_s1 done wall=28.044s conf=[0.9373572468757629] (29/44)
+[boltz] bb07_s4 done wall=30.359s conf=[0.7672182321548462] (30/44)
+[boltz] bb08_s2 done wall=16.493s conf=[0.8926475644111633] (31/44)
+[boltz] bb08_s3 done wall=27.135s conf=[0.9177832007408142] (32/44)
+[boltz] bb08_s4 done wall=17.896s conf=[0.9466026425361633] (33/44)
+[boltz] bb09_s1 done wall=17.909s conf=[0.8464033007621765] (34/44)
+[boltz] bb08_s5 done wall=29.159s conf=[0.8592740297317505] (35/44)
+[boltz] bb09_s3 done wall=15.625s conf=[0.7756150364875793] (36/44)
+[boltz] bb09_s2 done wall=22.781s conf=[0.8047670722007751] (37/44)
+[boltz] bb09_s4 done wall=22.457s conf=[0.77458256483078] (38/44)
+[boltz] bb10_s1 done wall=15.847s conf=[0.8479089140892029] (39/44)
+[boltz] bb09_s5 done wall=21.089s conf=[0.8424771428108215] (40/44)
+[boltz] bb10_s3 done wall=15.78s conf=[0.7868816256523132] (41/44)
+[boltz] bb10_s2 done wall=26.745s conf=[0.8181233406066895] (42/44)
+[boltz] bb10_s4 done wall=18.374s conf=[0.7971925139427185] (43/44)
+[boltz] bb10_s5 done wall=26.283s conf=[0.7678729891777039] (44/44)
+[table] wrote /workspace/AI4S-Practice/lesson-02/run/scores.csv rows=50 ok=50
+[top5] [
+ {
+  "rank": 1,
+  "candidate_id": "bb08_s4",
+  "ipSAE": 0.777699,
+  "scDockQ": 0.27375757906765064,
+  "ipTM": 0.9025653815592397,
+  "ipAE": 4.231265127043908,
+  "binder_pLDDT": 96.67026470588235,
+  "CA_RMSD": 0.6118212905300471
+ },
+ {
+  "rank": 2,
+  "candidate_id": "bb08_s1",
+  "ipSAE": 0.769214,
+  "scDockQ": 0.2138626848743139,
+  "ipTM": 0.9007559867118088,
+  "ipAE": 4.408681845758747,
+  "binder_pLDDT": 94.39883823529411,
+  "CA_RMSD": 0.9439364152650075
+ },
+ {
+  "rank": 3,
+  "candidate_id": "bb06_s3",
+  "ipSAE": 0.760291,
+  "scDockQ": 0.4299611690609419,
+  "ipTM": 0.8621220638904737,
+  "ipAE": 5.768949598121523,
+  "binder_pLDDT": 94.5712794117647,
+  "CA_RMSD": 0.7234392818976715
+ },
+ {
+  "rank": 4,
+  "candidate_id": "bb06_s4",
+  "ipSAE": 0.730213,
+  "scDockQ": 0.3580404496591663,
+  "ipTM": 0.8281826462444003,
+  "ipAE": 5.844325488485053,
+  "binder_pLDDT": 86.95224999999999,
+  "CA_RMSD": 1.177006404737648
+ },
+ {
+  "rank": 5,
+  "candidate_id": "bb06_s5",
+  "ipSAE": 0.72207,
+  "scDockQ": 0.16099476512354663,
+  "ipTM": 0.8128326732149103,
+  "ipAE": 6.301351715971551,
+  "binder_pLDDT": 90.93608823529411,
+  "CA_RMSD": 3.3943109438149452
+ }
+]
